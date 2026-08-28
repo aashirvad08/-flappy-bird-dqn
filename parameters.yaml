@@ -1,0 +1,19 @@
+flappybirdv0:
+  env_id: FlappyBird-v0
+  epsilon_init: 1
+  epsilon_min: 0.05
+  # decay is applied per env step now, not per episode
+  epsilon_decay: 0.99995
+  replay_memory_size: 100000
+  min_replay_size: 1000
+  mini_batch_size: 32
+  # env steps between target-net syncs. Frequent syncs are what let a
+  # pipe-pass reward bootstrap back over the ~50 steps that precede it;
+  # at 1000 the same credit assignment took ~100x longer to propagate.
+  network_sync_rate: 10
+  alpha: 0.0001
+  gamma: 0.99
+  reward_threshold: 1000
+  enable_double_dqn: true
+  # flap rate used while exploring (uniform 0.5 pins the bird to the ceiling)
+  explore_flap_prob: 0.11
