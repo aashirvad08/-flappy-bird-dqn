@@ -1,0 +1,17 @@
+# virtualenvs
+.venv/
+venv/
+env/
+
+# python bytecode
+__pycache__/
+*.py[cod]
+
+# local experiments and backups
+*.bak
+flappybirdv0_backup.pt
+
+# editor / OS cruft
+.DS_Store
+.idea/
+.vscode/
